@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mongolia: The Frontier Opportunity | Khan Family Office Singapore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+    --forest: #024e31;
+    --forest-deep: #01331f;
+    --teal: #003b4a;
+    --accent: #06f98b;
+    --accent-muted: #0bc96e;
+    --gold: #c9a84c;
+    --gold-light: #f4edd8;
+    --ink: #1a1a1a;
+    --ink-light: #4a4a4a;
+    --ink-muted: #8a8a8a;
+    --paper: #fafaf8;
+    --paper-warm: #f5f3ef;
+    --rule: #d4d0c8;
+    --rule-light: #e8e5de;
+    --positive: #0a7a3e;
+    --negative: #b5232a;
+    --highlight-row: #f0f5f2;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 14.5px;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ─── LAYOUT ─── */
+.page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 48px;
+}
+
+/* ─── COVER ─── */
+.cover {
+    background: linear-gradient(168deg, var(--forest-deep) 0%, var(--forest) 40%, var(--teal) 100%);
+    color: #fff;
+    padding: 72px 0 56px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cover::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -80px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(6,249,139,0.06) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.cover::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+
+.cover-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 48px;
+}
+
+.cover-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.cover-logo {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+.cover-type {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.cover h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.cover h1 em {
+    font-style: italic;
+    color: var(--accent);
+}
+
+.cover-subtitle {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 40px;
+    max-width: 560px;
+}
+
+.cover-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.cover-metric {
+    background: rgba(0,0,0,0.15);
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.cover-metric .val {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.cover-metric .label {
+    font-size: 10.5px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+.cover-date {
+    margin-top: 32px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.5px;
+}
+
+/* ─── SECTIONS ─── */
+section {
+    padding: 48px 0;
+    border-bottom: 1px solid var(--rule-light);
+}
+
+section:last-of-type { border-bottom: none; }
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--accent-muted);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--forest-deep);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--forest);
+    margin: 32px 0 14px;
+}
+
+h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--forest);
+    margin-bottom: 10px;
+}
+
+p { margin-bottom: 14px; color: var(--ink-light); }
+
+.lead {
+    font-size: 16.5px;
+    line-height: 1.7;
+    color: var(--ink);
+    font-weight: 400;
+}
+
+strong { color: var(--ink); font-weight: 600; }
+
+/* ─── THESIS GRID ─── */
+.thesis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin: 28px 0;
+}
+
+.thesis-card {
+    background: #fff;
+    border: 1px solid var(--rule-light);
+    padding: 28px 24px;
+    position: relative;
+}
+
+.thesis-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--forest);
+}
+
+.thesis-card h4 { margin-bottom: 12px; }
+
+.thesis-card p {
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.thesis-card .stat {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 4px;
+}
+
+/* ─── TABLES ─── */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+thead th {
+    background: var(--forest-deep);
+    color: #fff;
+    padding: 11px 14px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+thead th:first-child { border-radius: 3px 0 0 0; }
+thead th:last-child { border-radius: 0 3px 0 0; }
+
+td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--rule-light);
+    vertical-align: middle;
+}
+
+tbody tr:hover { background: var(--highlight-row); }
+
+.tbl-label { font-weight: 600; color: var(--ink); }
+.tbl-right { text-align: right; }
+.tbl-center { text-align: center; }
+.pos { color: var(--positive); font-weight: 600; }
+.neg { color: var(--negative); font-weight: 600; }
+.muted { color: var(--ink-muted); }
+.highlight-row { background: var(--highlight-row); }
+.featured-row { background: #e6f2eb; border-left: 3px solid var(--accent-muted); }
+
+.table-note {
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* ─── FEATURED EQUITY ─── */
+.equity-feature {
+    background: #fff;
+    border: 1px solid var(--rule);
+    margin: 32px 0;
+    overflow: hidden;
+}
+
+.equity-header {
+    background: linear-gradient(135deg, var(--forest-deep), var(--teal));
+    color: #fff;
+    padding: 28px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.equity-header-left h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 26px;
+    color: #fff;
+    margin: 0 0 4px;
+}
+
+.equity-header-left .sub {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+}
+
+.equity-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.tag {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    background: rgba(6,249,139,0.15);
+    color: var(--accent);
+    border: 1px solid rgba(6,249,139,0.25);
+    border-radius: 2px;
+}
+
+.equity-body { padding: 32px; }
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.kpi {
+    text-align: center;
+    padding: 18px 12px;
+    background: var(--paper-warm);
+    border: 1px solid var(--rule-light);
+}
+
+.kpi .val {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--forest);
+    line-height: 1;
+}
+
+.kpi .desc {
+    font-size: 10.5px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-top: 6px;
+}
+
+/* ─── CALLOUT ─── */
+.callout {
+    background: var(--paper-warm);
+    border-left: 3px solid var(--forest);
+    padding: 18px 24px;
+    margin: 24px 0;
+    font-size: 14px;
+    color: var(--ink-light);
+}
+
+.callout strong { color: var(--forest); }
+
+.callout-access {
+    background: var(--forest-deep);
+    color: #fff;
+    padding: 32px;
+    margin: 36px 0;
+    position: relative;
+}
+
+.callout-access::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--accent);
+}
+
+.callout-access h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--accent);
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.callout-access p {
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 10px;
+}
+
+.callout-access strong { color: #fff; }
+
+/* ─── TWO COLUMN ─── */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin: 24px 0;
+}
+
+.col-card {
+    background: #fff;
+    border: 1px solid var(--rule-light);
+    padding: 24px;
+}
+
+.col-card h4 { color: var(--forest); }
+.col-card p { font-size: 13.5px; margin: 0; }
+
+.col-card .metric-highlight {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--forest);
+    margin-top: 12px;
+}
+
+/* ─── RISK ─── */
+.risk-box {
+    border: 1px solid var(--rule);
+    padding: 28px 32px;
+    margin: 24px 0;
+    background: #fff;
+}
+
+.risk-box h3 {
+    font-size: 18px;
+    color: var(--ink);
+    margin: 0 0 16px;
+}
+
+.risk-item {
+    padding: 6px 0 6px 18px;
+    position: relative;
+    font-size: 13.5px;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+}
+
+.risk-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--rule);
+}
+
+.risk-item strong { color: var(--ink); }
+
+/* ─── CTA ─── */
+.cta {
+    background: linear-gradient(135deg, var(--forest-deep), var(--teal));
+    color: #fff;
+    padding: 48px;
+    text-align: center;
+    margin: 48px 0;
+    position: relative;
+}
+
+.cta h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: #fff;
+    font-size: 30px;
+}
+
+.cta p {
+    color: rgba(255,255,255,0.8);
+    font-size: 15px;
+    max-width: 520px;
+    margin: 12px auto 24px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--forest-deep);
+    padding: 14px 44px;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.cta-btn:hover {
+    background: #fff;
+    color: var(--forest);
+}
+
+/* ─── FOOTER ─── */
+footer {
+    border-top: 1px solid var(--rule);
+    padding: 32px 0;
+    margin-top: 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 24px;
+}
+
+.footer-col h4 {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.footer-col p {
+    font-size: 12px;
+    color: var(--ink-muted);
+    margin-bottom: 3px;
+}
+
+.disclaimer {
+    border-top: 1px solid var(--rule-light);
+    padding-top: 20px;
+    font-size: 10.5px;
+    color: var(--ink-muted);
+    line-height: 1.7;
+}
+
+/* ─── PRINT ─── */
+@media print {
+    .cover { break-after: page; }
+    section { break-inside: avoid; }
+    .equity-feature, .callout-access, .cta { break-inside: avoid; }
+    body { font-size: 12px; }
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 768px) {
+    .page { padding: 0 20px; }
+    .cover-inner { padding: 0 20px; }
+    .cover h1 { font-size: 34px; }
+    .cover-metrics, .thesis-grid, .kpi-grid, .two-col, .footer-grid { grid-template-columns: 1fr; }
+    h2 { font-size: 26px; }
+    .equity-header { flex-direction: column; gap: 16px; }
+}
+</style>
+</head>
+</head>
+<body>
+
+<div class="cover">
+    <div class="cover-inner">
+        <div class="cover-brand">
+            <div class="cover-logo">KHAN FAMILY OFFICE</div>
+            <div class="cover-type">Singapore</div>
+        </div>
+        <h1>Mongolia: The <em>Frontier</em><br>Opportunity</h1>
+        <p class="cover-subtitle">A generational commodity cycle. Double-digit dividend yields. Equity valuations at a fraction of global peers. A market that most investors cannot access &mdash; until now.</p>
+        <div class="cover-metrics">
+            <div class="cover-metric">
+                <div class="val">5.9%</div>
+                <div class="label">GDP Growth<br>2025 (ADB/WB)</div>
+            </div>
+            <div class="cover-metric">
+                <div class="val">+86%</div>
+                <div class="label">Khan Bank<br>USD Total Return</div>
+            </div>
+            <div class="cover-metric">
+                <div class="val">~24%</div>
+                <div class="label">Khan Bank<br>Annualised (USD)</div>
+            </div>
+            <div class="cover-metric">
+                <div class="val">15.3%</div>
+                <div class="label">Khan Bank<br>Dividend Yield</div>
+            </div>
+        </div>
+        <p class="cover-date">March 2026 &nbsp;|&nbsp; Prepared for Qualified Investors</p>
+    </div>
+</div>
+
+<div class="page">
+
+<section>
+    <div class="section-label">Why Mongolia</div>
+    <h2>A Structural Growth Story Most Investors Have Not Yet Discovered</h2>
+    <p class="lead">Mongolia's economy is being transformed by a generational commodity cycle. With GDP growth consistently above 5%, record mineral exports, and the world's 4th largest copper mine ramping to full production, the country is entering a sustained period of economic expansion that its capital markets have only begun to reflect.</p>
+
+    <div class="thesis-grid">
+        <div class="thesis-card">
+            <div class="stat">5.7&ndash;5.9%</div>
+            <h4>GDP Growth</h4>
+            <p>Among the strongest in Asia. Driven by Oyu Tolgoi (Rio Tinto, world's 4th largest copper mine by 2030), record coal exports of 83.7M tonnes in 2024, and expanding domestic consumption. Foreign reserves exceed USD 7B; debt manageable at ~40% of GDP.</p>
+        </div>
+        <div class="thesis-card">
+            <div class="stat">$3.8B</div>
+            <h4>Nascent Capital Market</h4>
+            <p>The entire Mongolian Stock Exchange is smaller than a single mid-cap S&P 500 company. Mongolia was the world's #1 performing stock market in 2021. FTSE reclassified Mongolia as a Frontier Market in 2023 &mdash; institutional visibility is just beginning.</p>
+        </div>
+        <div class="thesis-card">
+            <div class="stat">30%+</div>
+            <h4>GDP from Oyu Tolgoi</h4>
+            <p>By 2028&ndash;2036, this single mine is projected to contribute over 30% of Mongolia's GDP, producing 500,000 tonnes of copper annually. Only 2.6% of Mongolia's vast territory is currently under exploration licence.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-label">What: The Opportunity</div>
+    <h2>Proven Returns Across Sectors</h2>
+    <p class="lead">Mongolian equities have delivered compelling USD-denominated returns across mining, banking, consumer, and financial services sectors. All returns below are adjusted for MNT/USD currency movements.</p>
+
+    <table>
+        <thead>
+            <tr><th>#</th><th>Company</th><th>Sector</th><th class="tbl-right">Div Yield</th><th class="tbl-right">~3-Year USD Return</th><th class="tbl-right">Annualised</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td class="tbl-label">LendMN</td><td>Fintech / NBFI</td><td class="tbl-right muted">n/a</td><td class="tbl-right pos">+374%</td><td class="tbl-right pos">~68% p.a.</td></tr>
+            <tr><td>2</td><td class="tbl-label">Tavan Tolgoi</td><td>Coal Mining</td><td class="tbl-right"><strong>20.5%</strong></td><td class="tbl-right pos">+197%</td><td class="tbl-right pos">~44% p.a.</td></tr>
+            <tr class="featured-row"><td>3</td><td class="tbl-label">Khan Bank</td><td>Banking</td><td class="tbl-right"><strong>15.3%</strong></td><td class="tbl-right pos"><strong>+86%</strong></td><td class="tbl-right pos"><strong>~24% p.a.</strong></td></tr>
+            <tr><td>4</td><td class="tbl-label">Shivee Ovoo</td><td>Mining / Energy</td><td class="tbl-right muted">0%</td><td class="tbl-right pos">+71%</td><td class="tbl-right pos">~20% p.a.</td></tr>
+            <tr><td>5</td><td class="tbl-label">XacBank</td><td>Banking</td><td class="tbl-right">5.4%</td><td class="tbl-right pos">+57%</td><td class="tbl-right pos">~16% p.a.</td></tr>
+            <tr><td>6</td><td class="tbl-label">Suu JSC</td><td>Dairy / Consumer</td><td class="tbl-right muted">n/a</td><td class="tbl-right pos">+50%</td><td class="tbl-right pos">~15% p.a.</td></tr>
+            <tr><td>7</td><td class="tbl-label">Invescore NBFI</td><td>Financial Services</td><td class="tbl-right muted">n/a</td><td class="tbl-right pos">+47%</td><td class="tbl-right pos">~14% p.a.</td></tr>
+        </tbody>
+    </table>
+    <p class="table-note">All returns in USD, adjusted for MNT depreciation (MNT/USD: 3,530 in Mar 2023 to 3,575 in Mar 2026 &mdash; only 1.3% depreciation over the period). Khan Bank return includes dividends received (MNT 337/share). Banks IPO'd 2022&ndash;2023; "3-Year" for these stocks is measured since IPO. Tavan Tolgoi additionally delivered +249% over 5 years in USD. Data as of March 19, 2026. Sources: MSE, investing.com, Khan Bank Annual Reports.</p>
+</section>
+
+<section>
+    <div class="section-label">Featured: Khan Bank</div>
+    <h2>Mongolia's Largest Bank &mdash; Strong Performance, Deep Value</h2>
+
+    <div class="equity-feature">
+        <div class="equity-header">
+            <div class="equity-header-left">
+                <h3>Khan Bank JSC</h3>
+                <div class="sub">MSE: KHAN&ensp;|&ensp;30% of national banking assets&ensp;|&ensp;547 branches&ensp;|&ensp;First Mongolian company in a global equity index</div>
+            </div>
+            <div class="equity-tags">
+                <span class="tag">FTSE Frontier Index</span>
+                <span class="tag">Moody's B1</span>
+                <span class="tag">Fitch B+</span>
+            </div>
+        </div>
+        <div class="equity-body">
+            <div class="kpi-grid">
+                <div class="kpi">
+                    <div class="val">+86%</div>
+                    <div class="desc">USD Total Return</div>
+                </div>
+                <div class="kpi">
+                    <div class="val">~24%</div>
+                    <div class="desc">Annualised (USD)</div>
+                </div>
+                <div class="kpi">
+                    <div class="val">15.3%</div>
+                    <div class="desc">Dividend Yield</div>
+                </div>
+                <div class="kpi">
+                    <div class="val">2.9 yrs</div>
+                    <div class="desc">Since IPO (Apr 2023)</div>
+                </div>
+            </div>
+
+            <h3>Return Breakdown (USD, Since IPO)</h3>
+            <table>
+                <thead>
+                    <tr><th>Component</th><th class="tbl-right">Per Share (MNT)</th><th class="tbl-right">Per Share (USD)</th><th class="tbl-right">Return on Cost</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="tbl-label">IPO Price (April 2023)</td><td class="tbl-right">959</td><td class="tbl-right">$0.272</td><td class="tbl-right muted">Baseline</td></tr>
+                    <tr><td class="tbl-label">Price Appreciation</td><td class="tbl-right">+495</td><td class="tbl-right">+$0.135</td><td class="tbl-right pos">+49.6%</td></tr>
+                    <tr><td class="tbl-label">FY2023 Dividend (Apr 2024)</td><td class="tbl-right">+141.73</td><td class="tbl-right">+$0.041</td><td class="tbl-right pos">+15.1%</td></tr>
+                    <tr><td class="tbl-label">FY2024 Dividend (Apr 2025)</td><td class="tbl-right">+195.00</td><td class="tbl-right">+$0.057</td><td class="tbl-right pos">+20.9%</td></tr>
+                    <tr style="border-top:2px solid var(--forest);"><td class="tbl-label"><strong>Total USD Return</strong></td><td class="tbl-right"><strong>+831.73</strong></td><td class="tbl-right"><strong>+$0.233</strong></td><td class="tbl-right pos"><strong>+85.7%</strong></td></tr>
+                    <tr><td class="tbl-label"><strong>Annualised</strong></td><td></td><td></td><td class="tbl-right pos"><strong>~24% p.a.</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h3>Why It's Still Cheap</h3>
+            <p>Despite delivering 28.5% return on equity and 15.3% dividend yield, Khan Bank trades at a deep discount to both developed and frontier banking peers:</p>
+            <table>
+                <thead>
+                    <tr><th>Metric</th><th class="tbl-right">Khan Bank</th><th class="tbl-right">DBS Singapore</th><th class="tbl-right">Frontier Banks</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="tbl-label">P/E Ratio</td><td class="tbl-right pos"><strong>3.0x</strong></td><td class="tbl-right">8&ndash;14x</td><td class="tbl-right">5&ndash;8x</td></tr>
+                    <tr><td class="tbl-label">P/B Ratio</td><td class="tbl-right pos"><strong>0.84x</strong></td><td class="tbl-right">2.28x</td><td class="tbl-right">0.8&ndash;1.2x</td></tr>
+                    <tr><td class="tbl-label">Dividend Yield</td><td class="tbl-right pos"><strong>15.3%</strong></td><td class="tbl-right">4.8%</td><td class="tbl-right">4&ndash;8%</td></tr>
+                    <tr><td class="tbl-label">ROE</td><td class="tbl-right pos"><strong>28.5%</strong></td><td class="tbl-right">16.3%</td><td class="tbl-right">15&ndash;20%</td></tr>
+                </tbody>
+            </table>
+            <p class="table-note">Khan Bank delivers 1.7x the return on equity of DBS at less than one-third the P/E multiple, with 3x the dividend yield. DBS data: SGX filings, March 2026.</p>
+
+            <h3>Upcoming Catalysts</h3>
+            <div class="two-col">
+                <div class="col-card">
+                    <h4>Near-Term</h4>
+                    <p><strong>April 2026:</strong> FY2024 dividend payout (MNT 373.5 billion, ~MNT 195/share). FTSE Frontier passive flows continue building. Both Moody's and Fitch upgraded 2024&ndash;2025; further upgrades tied to sovereign improvement.</p>
+                </div>
+                <div class="col-card">
+                    <h4>Structural</h4>
+                    <p><strong>10% free float</strong> creates scarcity value; any increase is a major liquidity event. First Mongolian company ever in a global equity index. BNY Mellon correspondent banking established 2024. Oyu Tolgoi GDP effect lifts the entire banking sector.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-label">Why Now</div>
+    <h2>The Window Is Open &mdash; But It Won't Stay This Way</h2>
+    <p class="lead">Mongolia's capital market is at an inflection point. FTSE Frontier classification, sovereign credit upgrades, and the Oyu Tolgoi ramp-up are converging to attract institutional capital. Early participants benefit from the current access barrier; as connectivity improves, the valuation gap will narrow.</p>
+
+    <div class="callout">
+        <strong>The access barrier is the opportunity.</strong> The Mongolian Stock Exchange cannot be accessed through any international broker &mdash; no Interactive Brokers, no Saxo, no Bloomberg Terminal trading. Foreign investors must use a local custodian bank. This structural friction keeps valuations depressed and positions early movers for outsized returns as the market opens.
+    </div>
+
+    <div class="callout-access">
+        <h3>How It Works</h3>
+        <p>To invest in MSE-listed equities, foreign investors must open a local brokerage account, register with Mongolia's Central Securities Depository (MCSD), and appoint a licensed custodian bank. Currently, <strong>three banks</strong> hold custodian licences: Khan Bank, TDB, and Golomt Bank.</p>
+        <p>Khan Bank is the only custodian that is also a constituent of a global equity index &mdash; and the only one with an international office dedicated to serving foreign investors.</p>
+    </div>
+</section>
+
+<section>
+    <div class="section-label">How: Your Access Point</div>
+    <h2>Khan Family Office, Singapore</h2>
+    <p class="lead">Interested in learning more? Contact our Singapore office. We guide you through the entire process &mdash; from initial consultation to account setup, trade execution, and ongoing portfolio reporting &mdash; so you can focus on the investment opportunity, not the logistics.</p>
+
+    <div class="two-col">
+        <div class="col-card">
+            <h4>We Manage the Process</h4>
+            <p>Opening your Mongolian brokerage and custody account, registering with the Central Securities Depository, managing FX conversion, executing trades on the MSE, processing dividends, and providing regular portfolio statements. What would otherwise require navigating Mongolian regulations independently becomes a single, managed relationship.</p>
+        </div>
+        <div class="col-card">
+            <h4>Regulated, Professional, Local</h4>
+            <p>Khan Family Office operates from Singapore under a CMS Fund Management licence &mdash; providing the regulatory framework, English-speaking service, and institutional-grade reporting that professional investors expect. We are backed by Khan Bank, Mongolia's largest and most trusted financial institution.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-label">Risk Factors</div>
+    <h2>Important Considerations</h2>
+
+    <div class="risk-box">
+        <div class="risk-item"><strong>Liquidity:</strong> Only ~30 of 185 MSE-listed stocks trade actively. Khan Bank's free float is 10%. Large orders may move the market or face execution delays.</div>
+        <div class="risk-item"><strong>Concentration:</strong> Mining accounts for ~90% of exports, with China absorbing ~90% of mineral exports. Economic concentration is high.</div>
+        <div class="risk-item"><strong>Regulatory &amp; Political:</strong> A 2024 law requires 34% state ownership of strategic mining deposits. Coalition government collapsed June 2025 (reformed September 2025). Foreign investor participation has declined since 2020.</div>
+        <div class="risk-item"><strong>Currency:</strong> The MNT has depreciated 25% against USD over five years (stable over three years). No liquid hedging market exists for MNT exposure.</div>
+        <div class="risk-item"><strong>MSCI Exclusion:</strong> Mongolia remains an MSCI "Standalone Market" &mdash; not in MSCI Frontier or Emerging indices, limiting passive institutional capital flows.</div>
+        <div class="risk-item"><strong>Inflation:</strong> CPI at 7.5% (December 2025) &mdash; elevated relative to the region, though central bank policy has been responsive.</div>
+    </div>
+    <p class="table-note" style="margin-top:4px;">This document is for informational purposes only and does not constitute an offer, solicitation, or investment advice. Past performance is not indicative of future results. Investors should conduct independent due diligence and consult qualified financial advisors before making investment decisions.</p>
+</section>
+
+<div class="cta">
+    <h2>Ready to Learn More?</h2>
+    <p>Contact our Singapore office for a confidential discussion about Mongolian investment opportunities and how we can structure access for you.</p>
+    <a href="mailto:singapore@khanfamilyoffice.com" class="cta-btn">Contact Our Singapore Office</a>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Khan Family Office Pte. Ltd.</p>
+            <p>Singapore</p>
+            <p>singapore@khanfamilyoffice.com</p>
+        </div>
+        <div class="footer-col">
+            <h4>About</h4>
+            <p>Khan Family Office is the international investor relations arm of Khan Bank, Mongolia's largest bank (est. 1991). Licensed by the Monetary Authority of Singapore (CMS Fund Management).</p>
+        </div>
+        <div class="footer-col">
+            <h4>Khan Bank</h4>
+            <p>30% of Mongolia's banking assets.</p>
+            <p>First Mongolian company in FTSE Frontier Index.</p>
+            <p>Moody's B1 | Fitch B+</p>
+        </div>
+    </div>
+    <div class="disclaimer">
+        &copy; 2026 Khan Family Office Pte. Ltd. All rights reserved. This document is confidential and intended solely for the recipient. It does not constitute an offer or solicitation to buy or sell securities in any jurisdiction. Forward-looking statements are subject to risks and uncertainties. Past performance is not indicative of future results. USD returns calculated using US Treasury reporting rates (March 2021: 2,849.63 MNT/USD) and Bank of Mongolia rates (March 2026: 3,575 MNT/USD). Data sourced from MSE, Khan Bank Annual Reports, FTSE Russell, Moody's, Fitch, ADB, World Bank, investing.com, and Capital Markets Mongolia.
+    </div>
+</footer>
+
+</div>
+</body>
+</html>
